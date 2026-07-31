@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: durak-tg-bot
+    runtime: docker
+    repo: https://github.com/YOUR_USERNAME/durak_tg_bot
+    branch: main
+    plan: free
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: WEBAPP_URL
+        sync: false
+      - key: PAYMENT_TOKEN
+        sync: false
+      - key: ADMIN_ID
+        sync: false
+    healthCheckPath: /
